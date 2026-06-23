@@ -1,0 +1,17 @@
+{
+  "name": "@cilivea/simple-edge",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@cilivea/cil-db": "workspace:*",
+    "@cilivea/cil-gw": "workspace:*",
+    "@cilivea/cilivea-value": "workspace:*"
+  }
+}
